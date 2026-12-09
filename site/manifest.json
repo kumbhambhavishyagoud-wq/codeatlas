@@ -1,0 +1,6 @@
+{
+  "entrypoint": "worker.js",
+  "modules": [{ "path": "worker.js" }],
+  "assetsDirectory": "dist",
+  "spa": true
+}
